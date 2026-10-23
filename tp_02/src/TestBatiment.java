@@ -1,8 +1,8 @@
 public class TestBatiment {
     public static void main(String[] args) {
-        Batiment building = new Batiment("1 Main Street");
-        Maison house = new Maison("2 Oak Street", 5);
-        Immeuble apartmentBuilding = new Immeuble("3 Park Avenue", 12);
+        Batiment building = new Batiment("Block 1");
+        Maison house = new Maison("1100 log", 3);
+        Immeuble apartmentBuilding = new Immeuble("22 JumpStreet", 12);
 
         System.out.println(building);
         System.out.println(house);
@@ -11,7 +11,9 @@ public class TestBatiment {
         house.setRoomCount(6);
         apartmentBuilding.setApartmentCount(14);
 
-        System.out.println("Updated house: " + house);
-        System.out.println("Updated apartment building: " + apartmentBuilding);
+        System.out.println("updated house: " + house);
+        System.out.println("updated building: " + apartmentBuilding);
+
+
     }
 }
