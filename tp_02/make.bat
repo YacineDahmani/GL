@@ -1,7 +1,7 @@
 @echo off
 setlocal enabledelayedexpansion
 
-set "SRC_DIR=src"
+set "SRC_DIR=code"
 set "DIST_DIR=dist"
 set "MAIN_CLASS=TestBatiment"
 
